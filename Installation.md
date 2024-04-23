@@ -14,7 +14,7 @@
    nano .env
    ```
 
-3. Important, one-time during first installation only, create table **registries**
+3. Important, must do this before migration, create table **registries**
    
    Change **DBUser** and **DBName** below according to your database setup
    ```
@@ -36,8 +36,14 @@
    php artisan migrate --seed
    ```
 
-7. Depend on your installation you may need this
+7. Depend on your installation you may need below actions
+
+   Adjust storage file permissions:
    ```
    sudo find storage/ bootstrap/ -type f -exec chmod 666 {} \;
+   ```
+
+   And, adjust storage directory permissions:
+   ```
    sudo find storage/ bootstrap/ -type d -exec chmod 777 {} \;
    ```
