@@ -1,4 +1,4 @@
-# Installation
+# Quick Install
 
 1. Get from github
    ```
